@@ -1,0 +1,92 @@
+{
+  "generated_at": "2026-12-10T20:59:45+08:00",
+  "documents": 20,
+  "required_documents": 20,
+  "columns": 19,
+  "required_fields": 9,
+  "missing_cells": 0,
+  "missing_rate": 0.0,
+  "duplicate_urls": 0,
+  "duplicate_titles": 0,
+  "duplicate_doc_ids": 0,
+  "date_valid": 20,
+  "date_range": [
+    "2026-11-26",
+    "2026-12-09"
+  ],
+  "markdown_ok": 20,
+  "documents_with_issues": 0,
+  "issue_count": 0,
+  "avg_content_chars": 2891.1,
+  "median_content_chars": 2513,
+  "avg_summary_chars": 96.0,
+  "categories": {
+    "智能体": 1,
+    "AI基础设施": 3,
+    "大模型": 13,
+    "具身智能": 2,
+    "AI工具": 1
+  },
+  "channels": {
+    "机器之心": 10,
+    "机器之心 SOTA模型": 10
+  },
+  "quality_score": 100,
+  "all_categories_valid": true,
+  "field_stats": [
+    {
+      "字段": "doc_id",
+      "非空": 20,
+      "缺失": 0,
+      "完整率": "100.0%"
+    },
+    {
+      "字段": "title",
+      "非空": 20,
+      "缺失": 0,
+      "完整率": "100.0%"
+    },
+    {
+      "字段": "date",
+      "非空": 20,
+      "缺失": 0,
+      "完整率": "100.0%"
+    },
+    {
+      "字段": "category",
+      "非空": 20,
+      "缺失": 0,
+      "完整率": "100.0%"
+    },
+    {
+      "字段": "function_summary",
+      "非空": 20,
+      "缺失": 0,
+      "完整率": "100.0%"
+    },
+    {
+      "字段": "keywords",
+      "非空": 20,
+      "缺失": 0,
+      "完整率": "100.0%"
+    },
+    {
+      "字段": "source",
+      "非空": 20,
+      "缺失": 0,
+      "完整率": "100.0%"
+    },
+    {
+      "字段": "url",
+      "非空": 20,
+      "缺失": 0,
+      "完整率": "100.0%"
+    },
+    {
+      "字段": "markdown_file",
+      "非空": 20,
+      "缺失": 0,
+      "完整率": "100.0%"
+    }
+  ]
+}
